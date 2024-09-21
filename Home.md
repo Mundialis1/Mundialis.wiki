@@ -4,3 +4,4 @@ Mundialis is a fintech company focused on holding online meetings between invest
 
 Where we are 100% focused on FACTORING. Mundialis does not finance other credit products through its platform, such as direct loans, purchase orders, irrigation bonds, state subsidies, etc. We only finance accounts receivable through our platform to provide greater security to our investors.
 
+Right now we created a Fan Token MUND (Mundialis) in order to reward our stakeholders, clientes, investors and collaborators, but in the very near future we will start tokenizing the invoices we offer to investors. 
